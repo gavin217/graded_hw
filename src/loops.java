@@ -5,6 +5,8 @@ public class loops {
     public loops(){
         countUp();
         nestedLoop();
+        countByThrees();
+        countDown();
     }
     public void countUp(){
     for(int x=1; x<6 ;x=x+1){
@@ -24,6 +26,11 @@ public class loops {
         System.out.println("happy loop year");
     }
     public void nestedLoop(){
-
+for(int a=1;a<6;a=a+1){
+    System.out.println();
+    for(int b=1;b<=a;b=b+1){
+        System.out.print(a +" ");
+    }
+}
     }
 }
